@@ -1,0 +1,36 @@
+{
+  "lang": "de",
+  "market": "Deutschland + Österreich + Schweiz",
+  "notes": "Seed deck. Lead with Bundesliga, Bayern/Dortmund, DFB-Pokal and Champions League.",
+  "clusters": {
+    "predictions": [
+      { "kw": "bundesliga tipps heute", "intent": "informational", "priority": 1 },
+      { "kw": "fußball tipps fürs wochenende", "intent": "informational", "priority": 1 },
+      { "kw": "bundesliga tipps und prognosen", "intent": "informational", "priority": 1 },
+      { "kw": "champions league tipps", "intent": "informational", "priority": 2 },
+      { "kw": "tippspiel prognosen", "intent": "informational", "priority": 3 }
+    ],
+    "trivia": [
+      { "kw": "fußball quiz fragen", "intent": "informational", "priority": 1 },
+      { "kw": "fußball wissensquiz", "intent": "informational", "priority": 1 },
+      { "kw": "bundesliga quiz", "intent": "informational", "priority": 2 },
+      { "kw": "wer bin ich fußballspieler", "intent": "informational", "priority": 2 },
+      { "kw": "fußball fragen und antworten", "intent": "informational", "priority": 2 },
+      { "kw": "wm quiz", "intent": "informational", "priority": 3 }
+    ],
+    "stats_and_standings": [
+      { "kw": "bundesliga tabelle", "intent": "navigational", "priority": 1 },
+      { "kw": "bundesliga torschützenliste", "intent": "informational", "priority": 1 },
+      { "kw": "champions league tabelle", "intent": "navigational", "priority": 2 },
+      { "kw": "bundesliga top scorer", "intent": "informational", "priority": 2 },
+      { "kw": "2. bundesliga tabelle", "intent": "navigational", "priority": 3 }
+    ],
+    "matches": [
+      { "kw": "wer hat gewonnen bayern vs dortmund", "intent": "informational", "priority": 1 },
+      { "kw": "nächstes spiel des fc bayern", "intent": "informational", "priority": 1 },
+      { "kw": "ergebnisse bundesliga heute", "intent": "informational", "priority": 1 },
+      { "kw": "aufstellung bayern heute", "intent": "informational", "priority": 2 },
+      { "kw": "wer überträgt bundesliga heute", "intent": "informational", "priority": 3 }
+    ]
+  }
+}

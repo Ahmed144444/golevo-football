@@ -1,0 +1,35 @@
+{
+  "lang": "ar",
+  "market": "GCC + MENA + Arab diaspora",
+  "notes": "Seed deck. RTL blog. Lead with Saudi Pro League, UCL, El Clásico, Egypt/Saudi national teams. Validate with native copywriter.",
+  "clusters": {
+    "predictions": [
+      { "kw": "توقعات مباريات اليوم", "intent": "informational", "priority": 1 },
+      { "kw": "توقعات الدوري السعودي", "intent": "informational", "priority": 1 },
+      { "kw": "توقعات دوري أبطال أوروبا", "intent": "informational", "priority": 2 },
+      { "kw": "توقعات مباريات الدوري الإنجليزي", "intent": "informational", "priority": 2 },
+      { "kw": "توقعات الكلاسيكو", "intent": "informational", "priority": 3 }
+    ],
+    "trivia": [
+      { "kw": "أسئلة كرة القدم", "intent": "informational", "priority": 1 },
+      { "kw": "أسئلة وأجوبة عن كرة القدم", "intent": "informational", "priority": 1 },
+      { "kw": "مسابقة كرة القدم", "intent": "informational", "priority": 1 },
+      { "kw": "اختبار معلومات كرة القدم", "intent": "informational", "priority": 2 },
+      { "kw": "من هو اللاعب", "intent": "informational", "priority": 2 }
+    ],
+    "stats_and_standings": [
+      { "kw": "ترتيب الدوري السعودي", "intent": "navigational", "priority": 1 },
+      { "kw": "جدول ترتيب الدوري الإنجليزي", "intent": "navigational", "priority": 1 },
+      { "kw": "هدافي الدوري السعودي", "intent": "informational", "priority": 2 },
+      { "kw": "ترتيب دوري أبطال أوروبا", "intent": "navigational", "priority": 2 },
+      { "kw": "هدافي دوري أبطال أوروبا", "intent": "informational", "priority": 2 }
+    ],
+    "matches": [
+      { "kw": "من فاز في الكلاسيكو", "intent": "informational", "priority": 1 },
+      { "kw": "نتيجة مباراة الهلال اليوم", "intent": "informational", "priority": 1 },
+      { "kw": "نتيجة مباراة النصر اليوم", "intent": "informational", "priority": 1 },
+      { "kw": "مباريات اليوم والقنوات الناقلة", "intent": "informational", "priority": 2 },
+      { "kw": "موعد مباراة الأهلي القادمة", "intent": "informational", "priority": 3 }
+    ]
+  }
+}

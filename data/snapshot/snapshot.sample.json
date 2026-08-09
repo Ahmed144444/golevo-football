@@ -1,0 +1,26 @@
+{
+  "dataAsOf": "2026-08-08T08:00:00.000Z",
+  "generatedAt": "2026-08-08T08:00:00.000Z",
+  "source": "football-data.org",
+  "competitions": ["PL", "PD", "BL1", "SA", "FL1"],
+  "fixtures": [
+    { "id": "1", "league": "PL", "home": "Arsenal", "away": "Chelsea", "date": "2026-08-08T14:00:00Z", "result": null },
+    { "id": "2", "league": "PL", "home": "Manchester City", "away": "Liverpool", "date": "2026-08-08T16:30:00Z", "result": null },
+    { "id": "3", "league": "PD", "home": "Real Madrid", "away": "Atlético Madrid", "date": "2026-08-08T19:00:00Z", "result": null },
+    { "id": "4", "league": "PD", "home": "Barcelona", "away": "Sevilla", "date": "2026-08-08T21:00:00Z", "result": null },
+    { "id": "5", "league": "BL1", "home": "Bayern Munich", "away": "Borussia Dortmund", "date": "2026-08-08T17:30:00Z", "result": null },
+    { "id": "6", "league": "SA", "home": "Inter", "away": "Juventus", "date": "2026-08-08T19:45:00Z", "result": null },
+    { "id": "7", "league": "FL1", "home": "Paris Saint-Germain", "away": "Marseille", "date": "2026-08-08T20:45:00Z", "result": null }
+  ],
+  "standings": [
+    { "league": "PL", "pos": 1, "team": "Manchester City", "played": 2, "won": 2, "drawn": 0, "lost": 0, "gd": 5, "points": 6 },
+    { "league": "PL", "pos": 2, "team": "Arsenal", "played": 2, "won": 2, "drawn": 0, "lost": 0, "gd": 3, "points": 6 },
+    { "league": "PL", "pos": 3, "team": "Liverpool", "played": 2, "won": 1, "drawn": 1, "lost": 0, "gd": 2, "points": 4 },
+    { "league": "PL", "pos": 4, "team": "Chelsea", "played": 2, "won": 1, "drawn": 0, "lost": 1, "gd": 0, "points": 3 },
+    { "league": "PD", "pos": 1, "team": "Real Madrid", "played": 2, "won": 2, "drawn": 0, "lost": 0, "gd": 4, "points": 6 },
+    { "league": "PD", "pos": 2, "team": "Barcelona", "played": 2, "won": 1, "drawn": 1, "lost": 0, "gd": 2, "points": 4 },
+    { "league": "PD", "pos": 3, "team": "Atlético Madrid", "played": 2, "won": 1, "drawn": 0, "lost": 1, "gd": -1, "points": 3 },
+    { "league": "PD", "pos": 4, "team": "Sevilla", "played": 2, "won": 0, "drawn": 1, "lost": 1, "gd": -2, "points": 1 }
+  ],
+  "questionBank": []
+}

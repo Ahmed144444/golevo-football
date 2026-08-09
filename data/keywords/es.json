@@ -1,0 +1,36 @@
+{
+  "lang": "es",
+  "market": "LATAM + España",
+  "notes": "Seed deck. Lead with La Liga, Liga MX, Libertadores and El Clásico. Validate locally.",
+  "clusters": {
+    "predictions": [
+      { "kw": "pronósticos de fútbol de hoy", "intent": "informational", "priority": 1 },
+      { "kw": "pronósticos quiniela la liga", "intent": "informational", "priority": 1 },
+      { "kw": "predicciones fútbol del fin de semana", "intent": "informational", "priority": 2 },
+      { "kw": "pronósticos champions league", "intent": "informational", "priority": 2 },
+      { "kw": "ganadores apuestas fútbol", "intent": "informational", "priority": 3 }
+    ],
+    "trivia": [
+      { "kw": "trivia de fútbol preguntas", "intent": "informational", "priority": 1 },
+      { "kw": "preguntas y respuestas de fútbol", "intent": "informational", "priority": 1 },
+      { "kw": "quiz de fútbol mundial", "intent": "informational", "priority": 2 },
+      { "kw": "trivia del real madrid", "intent": "informational", "priority": 2 },
+      { "kw": "adivina el jugador", "intent": "informational", "priority": 2 },
+      { "kw": "trivia la liga", "intent": "informational", "priority": 3 }
+    ],
+    "stats_and_standings": [
+      { "kw": "tabla de posiciones la liga", "intent": "navigational", "priority": 1 },
+      { "kw": "máximos goleadores la liga", "intent": "informational", "priority": 1 },
+      { "kw": "tabla de posiciones liga mx", "intent": "navigational", "priority": 1 },
+      { "kw": "goleadores champions league", "intent": "informational", "priority": 2 },
+      { "kw": "pichichi 2026", "intent": "informational", "priority": 2 }
+    ],
+    "matches": [
+      { "kw": "quién ganó el clásico", "intent": "informational", "priority": 1 },
+      { "kw": "próximo partido del real madrid", "intent": "informational", "priority": 1 },
+      { "kw": "barcelona vs real madrid alineaciones", "intent": "informational", "priority": 2 },
+      { "kw": "resultado américa vs chivas", "intent": "informational", "priority": 2 },
+      { "kw": "resultados de la liga hoy", "intent": "informational", "priority": 3 }
+    ]
+  }
+}

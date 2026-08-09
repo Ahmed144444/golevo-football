@@ -1,0 +1,19 @@
+{
+  "name": "football-arena-tools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Snapshot builder, SEO post publisher (Blogger API v3), config builder",
+  "main": "publisher.js",
+  "scripts": {
+    "build:config": "node build-config.js",
+    "snapshot": "node snapshot.js",
+    "publish:dry": "node publisher.js --dry",
+    "publish": "node publisher.js",
+    "quiz": "node publisher.js --quiz",
+    "hub": "node publisher.js --hub"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "googleapis": "^140.0.1"
+  }
+}

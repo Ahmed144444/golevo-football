@@ -1,0 +1,36 @@
+{
+  "lang": "fr",
+  "market": "France + Afrique francophone",
+  "notes": "Seed deck. Lead with Ligue 1, PSG, CAN (AFCON) and Champions League.",
+  "clusters": {
+    "predictions": [
+      { "kw": "pronostics foot du jour", "intent": "informational", "priority": 1 },
+      { "kw": "pronostics ligue 1", "intent": "informational", "priority": 1 },
+      { "kw": "pronostics foot du week-end", "intent": "informational", "priority": 2 },
+      { "kw": "pronostics ligue des champions", "intent": "informational", "priority": 2 },
+      { "kw": "pronostics score exact", "intent": "informational", "priority": 3 }
+    ],
+    "trivia": [
+      { "kw": "quiz foot questions", "intent": "informational", "priority": 1 },
+      { "kw": "questions et réponses foot", "intent": "informational", "priority": 1 },
+      { "kw": "quiz de foot difficile", "intent": "informational", "priority": 2 },
+      { "kw": "quiz de la coupe du monde", "intent": "informational", "priority": 2 },
+      { "kw": "devine le joueur", "intent": "informational", "priority": 2 },
+      { "kw": "culture foot quiz", "intent": "informational", "priority": 3 }
+    ],
+    "stats_and_standings": [
+      { "kw": "classement ligue 1", "intent": "navigational", "priority": 1 },
+      { "kw": "classement ligue 1 buteurs", "intent": "informational", "priority": 1 },
+      { "kw": "classement ligue des champions", "intent": "navigational", "priority": 2 },
+      { "kw": "meilleur buteur ligue 1", "intent": "informational", "priority": 2 },
+      { "kw": "classement des buteurs ligue 1", "intent": "informational", "priority": 2 }
+    ],
+    "matches": [
+      { "kw": "qui a gagné le classique psg om", "intent": "informational", "priority": 1 },
+      { "kw": "prochain match du psg", "intent": "informational", "priority": 1 },
+      { "kw": "résultat match de foot aujourd'hui", "intent": "informational", "priority": 1 },
+      { "kw": "compo probable psg", "intent": "informational", "priority": 2 },
+      { "kw": "résultat coupe d'afrique", "intent": "informational", "priority": 3 }
+    ]
+  }
+}

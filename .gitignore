@@ -1,0 +1,19 @@
+# Node
+node_modules/
+*.log
+
+# Firebase CLI cache
+.firebase/
+
+# Vercel local state
+.vercel/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini

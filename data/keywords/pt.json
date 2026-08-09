@@ -1,0 +1,36 @@
+{
+  "lang": "pt",
+  "market": "Brasil + Portugal",
+  "notes": "Seed deck. Lead with Brasileirão, Libertadores, Flamengo/Palmeiras/Corinthians and Seleção.",
+  "clusters": {
+    "predictions": [
+      { "kw": "palpites de futebol de hoje", "intent": "informational", "priority": 1 },
+      { "kw": "palpites brasileirão", "intent": "informational", "priority": 1 },
+      { "kw": "palpites libertadores", "intent": "informational", "priority": 1 },
+      { "kw": "palpites premier league", "intent": "informational", "priority": 2 },
+      { "kw": "prognósticos de futebol", "intent": "informational", "priority": 3 }
+    ],
+    "trivia": [
+      { "kw": "quiz de futebol", "intent": "informational", "priority": 1 },
+      { "kw": "perguntas e respostas de futebol", "intent": "informational", "priority": 1 },
+      { "kw": "quiz da copa do mundo", "intent": "informational", "priority": 2 },
+      { "kw": "adivinhe o jogador", "intent": "informational", "priority": 2 },
+      { "kw": "quiz do flamengo", "intent": "informational", "priority": 2 },
+      { "kw": "curiosidades sobre futebol", "intent": "informational", "priority": 3 }
+    ],
+    "stats_and_standings": [
+      { "kw": "tabela do brasileirão", "intent": "navigational", "priority": 1 },
+      { "kw": "artilheiros do brasileirão", "intent": "informational", "priority": 1 },
+      { "kw": "classificação libertadores", "intent": "navigational", "priority": 2 },
+      { "kw": "artilheiros da libertadores", "intent": "informational", "priority": 2 },
+      { "kw": "campeonato brasileiro série a classificação", "intent": "navigational", "priority": 2 }
+    ],
+    "matches": [
+      { "kw": "resultado flamengo x palmeiras", "intent": "informational", "priority": 1 },
+      { "kw": "próximo jogo do corinthians", "intent": "informational", "priority": 1 },
+      { "kw": "onde assistir o jogo hoje", "intent": "informational", "priority": 1 },
+      { "kw": "escalação do flamengo hoje", "intent": "informational", "priority": 2 },
+      { "kw": "resultado do brasileirão hoje", "intent": "informational", "priority": 2 }
+    ]
+  }
+}

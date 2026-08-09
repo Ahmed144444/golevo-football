@@ -1,0 +1,540 @@
+{
+  "dataAsOf": "2026-08-08T08:00:00.000Z",
+  "generatedAt": "2026-08-08T08:00:00.000Z",
+  "source": "football-data.org",
+  "competitions": [
+    "PL",
+    "PD",
+    "BL1",
+    "SA",
+    "FL1"
+  ],
+  "fixtures": [
+    {
+      "id": "1",
+      "league": "PL",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "date": "2026-08-08T14:00:00Z",
+      "result": null
+    },
+    {
+      "id": "2",
+      "league": "PL",
+      "home": "Manchester City",
+      "away": "Liverpool",
+      "date": "2026-08-08T16:30:00Z",
+      "result": null
+    },
+    {
+      "id": "3",
+      "league": "PD",
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "date": "2026-08-08T19:00:00Z",
+      "result": null
+    },
+    {
+      "id": "4",
+      "league": "PD",
+      "home": "Barcelona",
+      "away": "Sevilla",
+      "date": "2026-08-08T21:00:00Z",
+      "result": null
+    },
+    {
+      "id": "5",
+      "league": "BL1",
+      "home": "Bayern Munich",
+      "away": "Borussia Dortmund",
+      "date": "2026-08-08T17:30:00Z",
+      "result": null
+    },
+    {
+      "id": "6",
+      "league": "SA",
+      "home": "Inter",
+      "away": "Juventus",
+      "date": "2026-08-08T19:45:00Z",
+      "result": null
+    },
+    {
+      "id": "7",
+      "league": "FL1",
+      "home": "Paris Saint-Germain",
+      "away": "Marseille",
+      "date": "2026-08-08T20:45:00Z",
+      "result": null
+    }
+  ],
+  "standings": [
+    {
+      "league": "PL",
+      "pos": 1,
+      "team": "Manchester City",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 5,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 2,
+      "team": "Arsenal",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 3,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 3,
+      "team": "Liverpool",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PL",
+      "pos": 4,
+      "team": "Chelsea",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": 0,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 1,
+      "team": "Real Madrid",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "league": "PD",
+      "pos": 2,
+      "team": "Barcelona",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PD",
+      "pos": 3,
+      "team": "Atlético Madrid",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": -1,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 4,
+      "team": "Sevilla",
+      "played": 2,
+      "won": 0,
+      "drawn": 1,
+      "lost": 1,
+      "gd": -2,
+      "points": 1
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "g1",
+      "category": "player",
+      "difficulty": "easy",
+      "q": "Which player has won the most Ballon d'Or awards?",
+      "options": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Michel Platini",
+        "Zinedine Zidane"
+      ],
+      "answer": 0,
+      "why": "Messi has won the award 8 times, more than any other player."
+    },
+    {
+      "id": "g2",
+      "category": "player",
+      "difficulty": "easy",
+      "q": "Which country does Kylian Mbappé represent at international level?",
+      "options": [
+        "Belgium",
+        "France",
+        "Spain",
+        "Portugal"
+      ],
+      "answer": 1,
+      "why": "Mbappé plays for France and won the 2018 World Cup."
+    },
+    {
+      "id": "g3",
+      "category": "player",
+      "difficulty": "medium",
+      "q": "Who holds the record for most goals in a single Premier League season?",
+      "options": [
+        "Erling Haaland",
+        "Harry Kane",
+        "Mohamed Salah",
+        "Alan Shearer"
+      ],
+      "answer": 0,
+      "why": "Haaland scored 36 goals in the 2022-23 season."
+    },
+    {
+      "id": "g4",
+      "category": "player",
+      "difficulty": "medium",
+      "q": "Which goalkeeper has kept the most clean sheets in Premier League history?",
+      "options": [
+        "Petr Čech",
+        "David de Gea",
+        "Peter Schmeichel",
+        "Edwin van der Sar"
+      ],
+      "answer": 0,
+      "why": "Čech kept 202 clean sheets in the Premier League."
+    },
+    {
+      "id": "g5",
+      "category": "player",
+      "difficulty": "hard",
+      "q": "Who was the top scorer at the 2022 FIFA World Cup?",
+      "options": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Harry Kane",
+        "Álvaro Morata"
+      ],
+      "answer": 0,
+      "why": "Mbappé scored 8 goals at Qatar 2022."
+    },
+    {
+      "id": "g6",
+      "category": "player",
+      "difficulty": "hard",
+      "q": "Which player has scored the most goals in the UEFA Champions League?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Robert Lewandowski",
+        "Karim Benzema"
+      ],
+      "answer": 0,
+      "why": "Ronaldo leads the competition with 140 goals."
+    },
+    {
+      "id": "g7",
+      "category": "clubs",
+      "difficulty": "easy",
+      "q": "Which club plays at the Santiago Bernabéu?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Atlético Madrid",
+        "Sevilla"
+      ],
+      "answer": 0,
+      "why": "The Bernabéu is Real Madrid's home stadium."
+    },
+    {
+      "id": "g8",
+      "category": "clubs",
+      "difficulty": "easy",
+      "q": "Which English club is nicknamed 'The Red Devils'?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "why": "Manchester United are known as the Red Devils."
+    },
+    {
+      "id": "g9",
+      "category": "clubs",
+      "difficulty": "medium",
+      "q": "Which club has won the most UEFA Champions League titles?",
+      "options": [
+        "Real Madrid",
+        "AC Milan",
+        "Bayern Munich",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "why": "Real Madrid have won the competition a record 15 times."
+    },
+    {
+      "id": "g10",
+      "category": "clubs",
+      "difficulty": "medium",
+      "q": "Which Brazilian club has won the most FIFA Club World Cups?",
+      "options": [
+        "Corinthians",
+        "São Paulo",
+        "Flamengo",
+        "Palmeiras"
+      ],
+      "answer": 0,
+      "why": "Corinthians won the Club World Cup in 2000 and 2012."
+    },
+    {
+      "id": "g11",
+      "category": "clubs",
+      "difficulty": "hard",
+      "q": "Which club founded the 'Galácticos' era in the early 2000s?",
+      "options": [
+        "Real Madrid",
+        "Barcelona",
+        "Juventus",
+        "Inter Milan"
+      ],
+      "answer": 0,
+      "why": "Real Madrid's Galácticos era brought Figo, Zidane, Ronaldo and Beckham."
+    },
+    {
+      "id": "g12",
+      "category": "clubs",
+      "difficulty": "hard",
+      "q": "Which club holds the record for the longest unbeaten run in Europe's top five leagues?",
+      "options": [
+        "Bayer Leverkusen",
+        "Arsenal",
+        "Juventus",
+        "Paris Saint-Germain"
+      ],
+      "answer": 0,
+      "why": "Leverkusen went 51 league games unbeaten under Xabi Alonso."
+    },
+    {
+      "id": "g13",
+      "category": "world",
+      "difficulty": "easy",
+      "q": "Which country has won the most FIFA World Cups?",
+      "options": [
+        "Brazil",
+        "Germany",
+        "Italy",
+        "Argentina"
+      ],
+      "answer": 0,
+      "why": "Brazil have won the World Cup 5 times."
+    },
+    {
+      "id": "g14",
+      "category": "world",
+      "difficulty": "easy",
+      "q": "In which year did the first FIFA World Cup take place?",
+      "options": [
+        "1930",
+        "1934",
+        "1938",
+        "1950"
+      ],
+      "answer": 0,
+      "why": "The inaugural World Cup was held in Uruguay in 1930."
+    },
+    {
+      "id": "g15",
+      "category": "world",
+      "difficulty": "medium",
+      "q": "Which nation won the UEFA European Championship in 2024?",
+      "options": [
+        "Spain",
+        "England",
+        "France",
+        "Italy"
+      ],
+      "answer": 0,
+      "why": "Spain beat England 2-1 in the Euro 2024 final."
+    },
+    {
+      "id": "g16",
+      "category": "world",
+      "difficulty": "medium",
+      "q": "Which country hosted the 2018 FIFA World Cup?",
+      "options": [
+        "Russia",
+        "Qatar",
+        "Brazil",
+        "South Africa"
+      ],
+      "answer": 0,
+      "why": "Russia hosted the 2018 World Cup, won by France."
+    },
+    {
+      "id": "g17",
+      "category": "world",
+      "difficulty": "hard",
+      "q": "Who is the all-time top scorer in men's international football?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Sunil Chhetri",
+        "Ali Daei"
+      ],
+      "answer": 0,
+      "why": "Ronaldo leads with 135+ international goals."
+    },
+    {
+      "id": "g18",
+      "category": "world",
+      "difficulty": "hard",
+      "q": "Which African nation reached the World Cup semi-finals in 2022?",
+      "options": [
+        "Morocco",
+        "Senegal",
+        "Ghana",
+        "Egypt"
+      ],
+      "answer": 0,
+      "why": "Morocco became the first African side to reach a World Cup semi-final."
+    },
+    {
+      "id": "g19",
+      "category": "stats",
+      "difficulty": "easy",
+      "q": "What is the standard number of players on the pitch for one team?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "why": "Each team fields 11 players, including the goalkeeper."
+    },
+    {
+      "id": "g20",
+      "category": "stats",
+      "difficulty": "easy",
+      "q": "How many points does a team earn for a win in most leagues?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "why": "A win is worth 3 points in virtually all major leagues."
+    },
+    {
+      "id": "g21",
+      "category": "stats",
+      "difficulty": "medium",
+      "q": "Which team has won the most consecutive top-flight titles in England?",
+      "options": [
+        "Manchester City",
+        "Liverpool",
+        "Manchester United",
+        "Arsenal"
+      ],
+      "answer": 0,
+      "why": "Manchester City won four consecutive Premier League titles from 2021 to 2024."
+    },
+    {
+      "id": "g22",
+      "category": "stats",
+      "difficulty": "medium",
+      "q": "Who holds the record for the most assists in Premier League history?",
+      "options": [
+        "Ryan Giggs",
+        "Kevin De Bruyne",
+        "Cesc Fàbregas",
+        "Wayne Rooney"
+      ],
+      "answer": 0,
+      "why": "Ryan Giggs recorded 162 Premier League assists."
+    },
+    {
+      "id": "g23",
+      "category": "stats",
+      "difficulty": "hard",
+      "q": "Which player scored the fastest goal in World Cup history (11 seconds)?",
+      "options": [
+        "Hakan Şükür",
+        "David Villa",
+        "Pelé",
+        "Michael Owen"
+      ],
+      "answer": 0,
+      "why": "Şükür scored after 11 seconds for Turkey vs South Korea in 2002."
+    },
+    {
+      "id": "g24",
+      "category": "stats",
+      "difficulty": "hard",
+      "q": "Which goalkeeper has the most caps for Germany?",
+      "options": [
+        "Manuel Neuer",
+        "Oliver Kahn",
+        "Jens Lehmann",
+        "Andreas Köpke"
+      ],
+      "answer": 0,
+      "why": "Neuer holds Germany's cap record among goalkeepers."
+    },
+    {
+      "id": "g25",
+      "category": "stats",
+      "difficulty": "medium",
+      "q": "Which club has won the most Brazilian Série A (Brasileirão) titles?",
+      "options": [
+        "Palmeiras",
+        "Flamengo",
+        "Santos",
+        "Corinthians"
+      ],
+      "answer": 0,
+      "why": "Palmeiras lead the Brasileirão title count."
+    },
+    {
+      "id": "g26",
+      "category": "stats",
+      "difficulty": "medium",
+      "q": "Which country has won the most Copa América titles?",
+      "options": [
+        "Argentina",
+        "Uruguay",
+        "Brazil",
+        "Chile"
+      ],
+      "answer": 0,
+      "why": "Argentina hold the Copa América record with 16 titles."
+    },
+    {
+      "id": "g27",
+      "category": "stats",
+      "difficulty": "hard",
+      "q": "Who is the all-time top scorer for the Brazil national team?",
+      "options": [
+        "Neymar",
+        "Pelé",
+        "Ronaldo",
+        "Romário"
+      ],
+      "answer": 0,
+      "why": "Neymar surpassed Pelé's record with his 79th Brazil goal."
+    }
+  ]
+}

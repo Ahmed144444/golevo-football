@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+<title>Golevo — Pronostics, Quiz et Défis de Football</title>
+<meta name="description" content="Pronostics, quiz et salles de défi de football en six langues. Jouez gratuitement."/>
+<link rel="stylesheet" href="/css/site.css"/>
+<link rel="stylesheet" href="/css/app.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="site-logo" href="/">Gole<em>vo</em></a>
+      <p class="site-tagline">Pronostics, quiz et défis de football</p>
+    </div>
+  </div>
+  <div class="topads"><div class="ad-slot ad-slot-header" id="ad-slot-header"></div></div>
+</header>
+
+<div id="app-root" data-locale="fr" data-dir="ltr"></div>
+
+<div class="content-grid">
+  <main class="main-col">
+    <div class="ad-slot ad-slot-incontent" id="ad-slot-incontent"></div>
+  </main>
+  <aside class="side-col">
+    <div class="ad-slot ad-slot-sidebar" id="ad-slot-sidebar"></div>
+    <div class="widget">
+      <h2 class="title">Salle de défi</h2>
+      <button class="arena-btn" data-arena-action="create-room">Créer une salle</button>
+      <button class="arena-btn arena-btn--ghost" data-arena-action="join-room">Rejoindre</button>
+    </div>
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-ads"><div class="ad-slot ad-slot-footer" id="ad-slot-footer"></div></div>
+  <div class="footer-meta">
+    <p>&copy; Golevo — contenu de divertissement et d'éducation uniquement. 18+. Jouez de manière responsable.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  window.__SNAPSHOT__ = '/data/fr/snapshot.json';
+  var scripts = ['/js/config.js','/js/lang/fr.js','/js/i18n.js','/js/api.js','/js/firebase.js','/js/game/predictions.js','/js/game/trivia.js','/js/game/rooms.js','/js/game/leaderboard.js','/js/main.js'];
+  var i = 0;
+  function next() {
+    if (i >= scripts.length) return;
+    var s = document.createElement('script');
+    s.src = scripts[i++];
+    s.async = false;
+    s.onload = function () { if (i === 1 && window.ARENA && window.ARENA.config && window.__SNAPSHOT__) window.ARENA.config.app.dataSnapshotUrl = window.__SNAPSHOT__; next(); };
+    s.onerror = next;
+    document.body.appendChild(s);
+  }
+  next();
+})();
+</script>
+</body>
+</html>

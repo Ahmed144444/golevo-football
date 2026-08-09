@@ -1,0 +1,43 @@
+{
+  "lang": "en",
+  "market": "global",
+  "notes": "Seed deck. Validate volumes and finalize with GSC/Search Console data after launch.",
+  "clusters": {
+    "predictions": [
+      { "kw": "football predictions today", "intent": "informational", "priority": 1 },
+      { "kw": "premier league predictions this weekend", "intent": "informational", "priority": 1 },
+      { "kw": "champions league predictions", "intent": "informational", "priority": 1 },
+      { "kw": "la liga predictions", "intent": "informational", "priority": 2 },
+      { "kw": "correct score predictions", "intent": "informational", "priority": 2 },
+      { "kw": "over under 2.5 predictions", "intent": "informational", "priority": 3 }
+    ],
+    "trivia": [
+      { "kw": "football trivia questions", "intent": "informational", "priority": 1 },
+      { "kw": "easy football trivia", "intent": "informational", "priority": 1 },
+      { "kw": "world cup trivia quiz", "intent": "informational", "priority": 1 },
+      { "kw": "premier league trivia quiz", "intent": "informational", "priority": 2 },
+      { "kw": "guess the player quiz", "intent": "informational", "priority": 2 },
+      { "kw": "football quiz questions and answers", "intent": "informational", "priority": 2 }
+    ],
+    "stats_and_standings": [
+      { "kw": "premier league table 2026", "intent": "navigational", "priority": 1 },
+      { "kw": "premier league top scorers", "intent": "informational", "priority": 1 },
+      { "kw": "champions league standings", "intent": "navigational", "priority": 2 },
+      { "kw": "la liga top scorers", "intent": "informational", "priority": 2 },
+      { "kw": "premier league golden boot race", "intent": "informational", "priority": 3 }
+    ],
+    "matches": [
+      { "kw": "who won man utd vs liverpool", "intent": "informational", "priority": 1 },
+      { "kw": "man city next match", "intent": "informational", "priority": 1 },
+      { "kw": "real madrid next match", "intent": "informational", "priority": 2 },
+      { "kw": "barcelona vs real madrid preview", "intent": "informational", "priority": 2 },
+      { "kw": "head to head arsenal vs chelsea", "intent": "informational", "priority": 3 }
+    ],
+    "evergreen": [
+      { "kw": "best football trivia questions", "intent": "informational", "priority": 2 },
+      { "kw": "football history quiz", "intent": "informational", "priority": 2 },
+      { "kw": "ballon d'or winners list", "intent": "informational", "priority": 2 },
+      { "kw": "most goals in a calendar year", "intent": "informational", "priority": 3 }
+    ]
+  }
+}

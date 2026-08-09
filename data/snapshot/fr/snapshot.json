@@ -1,0 +1,443 @@
+{
+  "dataAsOf": "2026-08-08T08:00:00.000Z",
+  "generatedAt": "2026-08-08T08:00:00.000Z",
+  "source": "football-data.org",
+  "competitions": [
+    "PL",
+    "PD",
+    "BL1",
+    "SA",
+    "FL1"
+  ],
+  "fixtures": [
+    {
+      "id": "1",
+      "league": "PL",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "date": "2026-08-08T14:00:00Z",
+      "result": null
+    },
+    {
+      "id": "2",
+      "league": "PL",
+      "home": "Manchester City",
+      "away": "Liverpool",
+      "date": "2026-08-08T16:30:00Z",
+      "result": null
+    },
+    {
+      "id": "3",
+      "league": "PD",
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "date": "2026-08-08T19:00:00Z",
+      "result": null
+    },
+    {
+      "id": "4",
+      "league": "PD",
+      "home": "Barcelona",
+      "away": "Sevilla",
+      "date": "2026-08-08T21:00:00Z",
+      "result": null
+    },
+    {
+      "id": "5",
+      "league": "BL1",
+      "home": "Bayern Munich",
+      "away": "Borussia Dortmund",
+      "date": "2026-08-08T17:30:00Z",
+      "result": null
+    },
+    {
+      "id": "6",
+      "league": "SA",
+      "home": "Inter",
+      "away": "Juventus",
+      "date": "2026-08-08T19:45:00Z",
+      "result": null
+    },
+    {
+      "id": "7",
+      "league": "FL1",
+      "home": "Paris Saint-Germain",
+      "away": "Marseille",
+      "date": "2026-08-08T20:45:00Z",
+      "result": null
+    }
+  ],
+  "standings": [
+    {
+      "league": "PL",
+      "pos": 1,
+      "team": "Manchester City",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 5,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 2,
+      "team": "Arsenal",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 3,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 3,
+      "team": "Liverpool",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PL",
+      "pos": 4,
+      "team": "Chelsea",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": 0,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 1,
+      "team": "Real Madrid",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "league": "PD",
+      "pos": 2,
+      "team": "Barcelona",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PD",
+      "pos": 3,
+      "team": "Atlético Madrid",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": -1,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 4,
+      "team": "Sevilla",
+      "played": 2,
+      "won": 0,
+      "drawn": 1,
+      "lost": 1,
+      "gd": -2,
+      "points": 1
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "fr1",
+      "category": "player",
+      "difficulty": "facile",
+      "q": "Quel joueur français a gagné le plus de Ballons d'Or ?",
+      "options": [
+        "Michel Platini",
+        "Zinédine Zidane",
+        "Karim Benzema",
+        "Thierry Henry"
+      ],
+      "answer": 0,
+      "why": "Platini a remporté trois Ballons d'Or de suite (1983-1985)."
+    },
+    {
+      "id": "fr2",
+      "category": "player",
+      "difficulty": "facile",
+      "q": "Quel joueur a été sacré meilleur buteur de la Coupe du monde 2022 ?",
+      "options": [
+        "Kylian Mbappé",
+        "Olivier Giroud",
+        "Lionel Messi",
+        "Antoine Griezmann"
+      ],
+      "answer": 0,
+      "why": "Mbappé a marqué 8 buts au Qatar."
+    },
+    {
+      "id": "fr3",
+      "category": "player",
+      "difficulty": "moyen",
+      "q": "Qui est le meilleur buteur de l'histoire de l'équipe de France ?",
+      "options": [
+        "Olivier Giroud",
+        "Thierry Henry",
+        "Kylian Mbappé",
+        "Karim Benzema"
+      ],
+      "answer": 0,
+      "why": "Giroud détient le record de buts en Bleu."
+    },
+    {
+      "id": "fr4",
+      "category": "player",
+      "difficulty": "moyen",
+      "q": "Quel gardien français a remporté la Coupe du monde 2018 ?",
+      "options": [
+        "Hugo Lloris",
+        "Steve Mandanda",
+        "Fabien Barthez",
+        "Benoît Costil"
+      ],
+      "answer": 0,
+      "why": "Lloris était capitaine lors du titre de 2018."
+    },
+    {
+      "id": "fr5",
+      "category": "player",
+      "difficulty": "difficile",
+      "q": "Qui est le meilleur buteur de l'histoire du PSG ?",
+      "options": [
+        "Kylian Mbappé",
+        "Zlatan Ibrahimović",
+        "Edinson Cavani",
+        "Pauleta"
+      ],
+      "answer": 0,
+      "why": "Mbappé a dépassé Cavani comme meilleur buteur du club."
+    },
+    {
+      "id": "fr6",
+      "category": "player",
+      "difficulty": "difficile",
+      "q": "Quel joueur ivoirien a marqué le but de la finale de la CAN 2023 ?",
+      "options": [
+        "Sébastien Haller",
+        "Franck Kessié",
+        "Nicolas Pépé",
+        "Simon Adingra"
+      ],
+      "answer": 0,
+      "why": "Haller a inscrit le but de la victoire de la Côte d'Ivoire."
+    },
+    {
+      "id": "fr7",
+      "category": "clubs",
+      "difficulty": "facile",
+      "q": "Quel club évolue au Parc des Princes ?",
+      "options": [
+        "Paris Saint-Germain",
+        "Olympique de Marseille",
+        "AS Monaco",
+        "Lyon"
+      ],
+      "answer": 0,
+      "why": "Le PSG joue au Parc des Princes."
+    },
+    {
+      "id": "fr8",
+      "category": "clubs",
+      "difficulty": "facile",
+      "q": "Quel est le club le plus titré de Ligue 1 ?",
+      "options": [
+        "Paris Saint-Germain",
+        "Saint-Étienne",
+        "Olympique de Marseille",
+        "Monaco"
+      ],
+      "answer": 0,
+      "why": "Le PSG détient le record de titres de champion de France."
+    },
+    {
+      "id": "fr9",
+      "category": "clubs",
+      "difficulty": "moyen",
+      "q": "Quel club est surnommé « les Gones » ?",
+      "options": [
+        "Olympique Lyonnais",
+        "Lille",
+        "Rennes",
+        "Saint-Étienne"
+      ],
+      "answer": 0,
+      "why": "L'OL est surnommé les Gones."
+    },
+    {
+      "id": "fr10",
+      "category": "clubs",
+      "difficulty": "moyen",
+      "q": "Quelle équipe a remporté la Ligue des champions en 2024 ?",
+      "options": [
+        "Real Madrid",
+        "Paris Saint-Germain",
+        "Manchester City",
+        "Bayern Munich"
+      ],
+      "answer": 0,
+      "why": "Le Real Madrid a gagné sa 15e Ligue des champions."
+    },
+    {
+      "id": "fr11",
+      "category": "clubs",
+      "difficulty": "difficile",
+      "q": "Quel club marseillais a remporté la seule Ligue des champions française ?",
+      "options": [
+        "Olympique de Marseille",
+        "AS Saint-Étienne",
+        "Monaco",
+        "Lille"
+      ],
+      "answer": 0,
+      "why": "L'OM a soulevé la coupe en 1993."
+    },
+    {
+      "id": "fr12",
+      "category": "clubs",
+      "difficulty": "difficile",
+      "q": "Quel club algérien est le plus titré de la Ligue des champions de la CAF ?",
+      "options": [
+        "JS Kabylie",
+        "ES Sétif",
+        "CR Belouizdad",
+        "USM Alger"
+      ],
+      "answer": 0,
+      "why": "La JSK est le club algérien le plus couronné sur la scène africaine."
+    },
+    {
+      "id": "fr13",
+      "category": "world",
+      "difficulty": "facile",
+      "q": "Combien de Coupes du monde la France a-t-elle remportées ?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "why": "La France a gagné en 1998 et 2018."
+    },
+    {
+      "id": "fr14",
+      "category": "world",
+      "difficulty": "facile",
+      "q": "Qui a marqué le doublé en finale de la Coupe du monde 2022 ?",
+      "options": [
+        "Kylian Mbappé",
+        "Lionel Messi",
+        "Angel Di Maria",
+        "Olivier Giroud"
+      ],
+      "answer": 0,
+      "why": "Mbappé a marqué un triplé en finale."
+    },
+    {
+      "id": "fr15",
+      "category": "world",
+      "difficulty": "moyen",
+      "q": "Quel pays africain a atteint les demi-finales du Mondial 2022 ?",
+      "options": [
+        "Maroc",
+        "Sénégal",
+        "Cameroun",
+        "Algérie"
+      ],
+      "answer": 0,
+      "why": "Le Maroc est entré dans l'histoire au Qatar."
+    },
+    {
+      "id": "fr16",
+      "category": "world",
+      "difficulty": "difficile",
+      "q": "Qui a remporté la Coupe d'Afrique des Nations 2023 ?",
+      "options": [
+        "Côte d'Ivoire",
+        "Sénégal",
+        "Nigeria",
+        "Égypte"
+      ],
+      "answer": 0,
+      "why": "La Côte d'Ivoire s'est imposée à domicile."
+    },
+    {
+      "id": "fr17",
+      "category": "stats",
+      "difficulty": "facile",
+      "q": "Combien de points rapporte une victoire en Ligue 1 ?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "why": "Une victoire vaut 3 points."
+    },
+    {
+      "id": "fr18",
+      "category": "stats",
+      "difficulty": "moyen",
+      "q": "Quel joueur est le meilleur buteur de l'histoire de la Ligue des champions ?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Robert Lewandowski",
+        "Karim Benzema"
+      ],
+      "answer": 0,
+      "why": "Ronaldo mène la liste avec 140 buts."
+    },
+    {
+      "id": "fr19",
+      "category": "stats",
+      "difficulty": "difficile",
+      "q": "Quel gardien détient le record de clean sheets en Ligue 1 ?",
+      "options": [
+        "Steve Mandanda",
+        "Gianluigi Donnarumma",
+        "Hugo Lloris",
+        "Stéphane Ruffier"
+      ],
+      "answer": 0,
+      "why": "Mandanda est le recordman des clean sheets dans l'élite."
+    },
+    {
+      "id": "fr20",
+      "category": "stats",
+      "difficulty": "moyen",
+      "q": "Quel club détient le record du plus long invincibilité dans le championnat de France ?",
+      "options": [
+        "Nantes",
+        "Paris Saint-Germain",
+        "Lyon",
+        "Monaco"
+      ],
+      "answer": 0,
+      "why": "Nantes a enchaîné 32 matchs sans défaite en 1994-95."
+    }
+  ],
+  "lang": "fr"
+}

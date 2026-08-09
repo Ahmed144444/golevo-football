@@ -1,0 +1,52 @@
+{
+  "rules": {
+    "rooms": {
+      ".read": "auth != null",
+      "$code": {
+        ".read": "auth != null",
+        "players": {
+          "$uid": {
+            ".write": "auth != null && auth.uid == $uid"
+          }
+        },
+        "answers": {
+          "$uid": {
+            ".write": "auth != null && auth.uid == $uid"
+          }
+        },
+        "scores": {
+          ".write": false
+        },
+        "packKeys": {
+          ".read": false,
+          ".write": false
+        },
+        "$other": {
+          ".write": "auth != null && newData.exists() && data.parent().child('host').val() == auth.uid"
+        }
+      }
+    },
+    "leaderboard": {
+      "$period": {
+        "$day": {
+          "$uid": {
+            ".read": true,
+            ".write": "auth != null && auth.uid == $uid && newData.child('score').isNumber() && newData.child('score').val() <= 1000"
+          }
+        }
+      }
+    },
+    "premium": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": false
+      }
+    },
+    "profiles": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    }
+  }
+}

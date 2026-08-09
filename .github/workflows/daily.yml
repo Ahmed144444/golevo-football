@@ -1,0 +1,55 @@
+name: Arena Daily Freshness Loop
+
+on:
+  schedule:
+    # 04:00 UTC — daily prediction + standings posts (fresh URLs for Google)
+    - cron: "0 4 * * *"
+    # 09:00 UTC on Mondays — weekly trivia pack
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+env:
+  BLOG_ID: ${{ secrets.BLOG_ID }}
+  BLOG_URL: ${{ secrets.BLOG_URL }}
+  CLIENT_ID: ${{ secrets.CLIENT_ID }}
+  CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
+  REFRESH_TOKEN: ${{ secrets.REFRESH_TOKEN }}
+  FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+  SNAPSHOT_COMPETITIONS: ${{ vars.SNAPSHOT_COMPETITIONS }}
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+
+      - name: Install tools
+        working-directory: tools
+        run: npm ci
+
+      - name: Build daily snapshot (EN)
+        working-directory: tools
+        run: node snapshot.js --lang=en
+
+      - name: Publish prediction + standings posts (EN)
+        working-directory: tools
+        run: |
+          node publisher.js --lang=en
+          node publisher.js --lang=en --hub
+
+      - name: Weekly trivia pack (Mondays)
+        if: github.event.schedule == '0 9 * * 1' || github.event_name == 'workflow_dispatch'
+        working-directory: tools
+        run: node publisher.js --lang=en --quiz
+
+      - name: Push snapshot to static host
+        # Set up after choosing your static host (GitHub Pages / S3 / Cloudflare R2 / Firebase Hosting).
+        run: |
+          echo "Upload data/snapshot/snapshot.json to your static CDN so the app can read it:"
+          echo "  URL: https://<cdn>/arena/data/snapshot.json"

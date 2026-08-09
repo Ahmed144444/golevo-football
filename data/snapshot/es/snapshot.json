@@ -1,0 +1,443 @@
+{
+  "dataAsOf": "2026-08-08T08:00:00.000Z",
+  "generatedAt": "2026-08-08T08:00:00.000Z",
+  "source": "football-data.org",
+  "competitions": [
+    "PL",
+    "PD",
+    "BL1",
+    "SA",
+    "FL1"
+  ],
+  "fixtures": [
+    {
+      "id": "1",
+      "league": "PL",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "date": "2026-08-08T14:00:00Z",
+      "result": null
+    },
+    {
+      "id": "2",
+      "league": "PL",
+      "home": "Manchester City",
+      "away": "Liverpool",
+      "date": "2026-08-08T16:30:00Z",
+      "result": null
+    },
+    {
+      "id": "3",
+      "league": "PD",
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "date": "2026-08-08T19:00:00Z",
+      "result": null
+    },
+    {
+      "id": "4",
+      "league": "PD",
+      "home": "Barcelona",
+      "away": "Sevilla",
+      "date": "2026-08-08T21:00:00Z",
+      "result": null
+    },
+    {
+      "id": "5",
+      "league": "BL1",
+      "home": "Bayern Munich",
+      "away": "Borussia Dortmund",
+      "date": "2026-08-08T17:30:00Z",
+      "result": null
+    },
+    {
+      "id": "6",
+      "league": "SA",
+      "home": "Inter",
+      "away": "Juventus",
+      "date": "2026-08-08T19:45:00Z",
+      "result": null
+    },
+    {
+      "id": "7",
+      "league": "FL1",
+      "home": "Paris Saint-Germain",
+      "away": "Marseille",
+      "date": "2026-08-08T20:45:00Z",
+      "result": null
+    }
+  ],
+  "standings": [
+    {
+      "league": "PL",
+      "pos": 1,
+      "team": "Manchester City",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 5,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 2,
+      "team": "Arsenal",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 3,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 3,
+      "team": "Liverpool",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PL",
+      "pos": 4,
+      "team": "Chelsea",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": 0,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 1,
+      "team": "Real Madrid",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "league": "PD",
+      "pos": 2,
+      "team": "Barcelona",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PD",
+      "pos": 3,
+      "team": "Atlético Madrid",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": -1,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 4,
+      "team": "Sevilla",
+      "played": 2,
+      "won": 0,
+      "drawn": 1,
+      "lost": 1,
+      "gd": -2,
+      "points": 1
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "es1",
+      "category": "player",
+      "difficulty": "facil",
+      "q": "¿Qué futbolista argentino ha ganado más veces el Balón de Oro?",
+      "options": [
+        "Lionel Messi",
+        "Alfredo Di Stéfano",
+        "Sergio Agüero",
+        "Diego Maradona"
+      ],
+      "answer": 0,
+      "why": "Messi lo ha ganado en 8 ocasiones, un récord absoluto."
+    },
+    {
+      "id": "es2",
+      "category": "player",
+      "difficulty": "facil",
+      "q": "¿De qué país es el delantero Vinícius Júnior?",
+      "options": [
+        "Brasil",
+        "Colombia",
+        "Argentina",
+        "Uruguay"
+      ],
+      "answer": 0,
+      "why": "Vinícius es brasileño y juega en el Real Madrid."
+    },
+    {
+      "id": "es3",
+      "category": "player",
+      "difficulty": "media",
+      "q": "¿Quién es el máximo goleador histórico del Real Madrid?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Raúl",
+        "Karim Benzema",
+        "Alfredo Di Stéfano"
+      ],
+      "answer": 0,
+      "why": "Cristiano Ronaldo marcó 450 goles con el Real Madrid."
+    },
+    {
+      "id": "es4",
+      "category": "player",
+      "difficulty": "media",
+      "q": "¿Qué portero español ganó el premio Zamora más veces?",
+      "options": [
+        "Víctor Valdés",
+        "Iker Casillas",
+        "Andoni Zubizarreta",
+        "Sergio Canales"
+      ],
+      "answer": 0,
+      "why": "Víctor Valdés ganó cinco Zamoras seguidos con el Barcelona."
+    },
+    {
+      "id": "es5",
+      "category": "player",
+      "difficulty": "dificil",
+      "q": "¿Quién fue el máximo goleador de la Eurocopa 2024?",
+      "options": [
+        "Dani Olmo",
+        "Harry Kane",
+        "Cody Gakpo",
+        "Jude Bellingham"
+      ],
+      "answer": 0,
+      "why": "Dani Olmo compartió la bota de oro de la Euro 2024."
+    },
+    {
+      "id": "es6",
+      "category": "player",
+      "difficulty": "dificil",
+      "q": "¿Qué jugador mexicano debutó con más goles en la Champions League?",
+      "options": [
+        "Hirving Lozano",
+        "Javier Hernández",
+        "Raúl Jiménez",
+        "Carlos Vela"
+      ],
+      "answer": 1,
+      "why": "El Chicharito marcó dos goles en su debut con el Manchester United."
+    },
+    {
+      "id": "es7",
+      "category": "clubs",
+      "difficulty": "facil",
+      "q": "¿Cuál es el estadio del FC Barcelona?",
+      "options": [
+        "Spotify Camp Nou",
+        "Santiago Bernabéu",
+        "Metropolitano",
+        "Mestalla"
+      ],
+      "answer": 0,
+      "why": "El Camp Nou es el estadio del Barcelona."
+    },
+    {
+      "id": "es8",
+      "category": "clubs",
+      "difficulty": "facil",
+      "q": "¿Qué club es conocido como 'Los Culés'?",
+      "options": [
+        "FC Barcelona",
+        "Real Madrid",
+        "Sevilla FC",
+        "Real Betis"
+      ],
+      "answer": 0,
+      "why": "El apodo 'culé' proviene de los primeros aficionados del Barça."
+    },
+    {
+      "id": "es9",
+      "category": "clubs",
+      "difficulty": "media",
+      "q": "¿Qué equipo español ha ganado más títulos de la Copa del Rey?",
+      "options": [
+        "FC Barcelona",
+        "Real Madrid",
+        "Athletic Club",
+        "Atlético de Madrid"
+      ],
+      "answer": 0,
+      "why": "El Barça lidera la Copa del Rey con más de 30 títulos."
+    },
+    {
+      "id": "es10",
+      "category": "clubs",
+      "difficulty": "media",
+      "q": "¿En qué año ganó la Selección de España la Eurocopa por última vez (hasta 2024)?",
+      "options": [
+        "2024",
+        "2016",
+        "2008",
+        "1992"
+      ],
+      "answer": 0,
+      "why": "España venció a Inglaterra 2-1 en la final de la Euro 2024."
+    },
+    {
+      "id": "es11",
+      "category": "clubs",
+      "difficulty": "dificil",
+      "q": "¿Qué club mexicano tiene más títulos de la Concacaf Champions Cup?",
+      "options": [
+        "América",
+        "Guadalajara",
+        "Cruz Azul",
+        "Pumas"
+      ],
+      "answer": 0,
+      "why": "El América es el máximo campeón de la Concacaf con más de 7 títulos."
+    },
+    {
+      "id": "es12",
+      "category": "clubs",
+      "difficulty": "dificil",
+      "q": "¿Qué equipo fue el primer campeón de La Liga en 1929?",
+      "options": [
+        "FC Barcelona",
+        "Real Madrid",
+        "Athletic Club",
+        "Real Sociedad"
+      ],
+      "answer": 0,
+      "why": "El Barcelona ganó la primera edición de La Liga."
+    },
+    {
+      "id": "es13",
+      "category": "world",
+      "difficulty": "facil",
+      "q": "¿Qué selección ha ganado más Copas del Mundo?",
+      "options": [
+        "Brasil",
+        "Argentina",
+        "Italia",
+        "España"
+      ],
+      "answer": 0,
+      "why": "Brasil tiene 5 mundiales, más que cualquier otra selección."
+    },
+    {
+      "id": "es14",
+      "category": "world",
+      "difficulty": "facil",
+      "q": "¿Dónde se disputó el Mundial 2014?",
+      "options": [
+        "Brasil",
+        "Rusia",
+        "Sudáfrica",
+        "Qatar"
+      ],
+      "answer": 0,
+      "why": "El Mundial 2014 se jugó en Brasil y lo ganó Alemania."
+    },
+    {
+      "id": "es15",
+      "category": "world",
+      "difficulty": "media",
+      "q": "¿Cuál es el máximo goleador histórico de la Selección Argentina?",
+      "options": [
+        "Lionel Messi",
+        "Gabriel Batistuta",
+        "Sergio Agüero",
+        "Hernán Crespo"
+      ],
+      "answer": 0,
+      "why": "Messi es el máximo artillero de la Albiceleste."
+    },
+    {
+      "id": "es16",
+      "category": "world",
+      "difficulty": "dificil",
+      "q": "¿Qué país africano alcanzó las semifinales del Mundial 2022?",
+      "options": [
+        "Marruecos",
+        "Senegal",
+        "Nigeria",
+        "Camerún"
+      ],
+      "answer": 0,
+      "why": "Marruecos hizo historia llegando a semifinales en Qatar 2022."
+    },
+    {
+      "id": "es17",
+      "category": "stats",
+      "difficulty": "facil",
+      "q": "¿Cuántos jugadores tiene un equipo en el campo?",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "answer": 0,
+      "why": "Cada equipo juega con 11 jugadores, incluido el portero."
+    },
+    {
+      "id": "es18",
+      "category": "stats",
+      "difficulty": "media",
+      "q": "¿Qué equipo ganó La Liga 2023-24?",
+      "options": [
+        "Real Madrid",
+        "FC Barcelona",
+        "Girona",
+        "Atlético de Madrid"
+      ],
+      "answer": 0,
+      "why": "El Real Madrid fue campeón de La Liga 2023-24."
+    },
+    {
+      "id": "es19",
+      "category": "stats",
+      "difficulty": "dificil",
+      "q": "¿Quién es el máximo goleador histórico de la selección de Chile?",
+      "options": [
+        "Alexis Sánchez",
+        "Eduardo Vargas",
+        "Iván Zamorano",
+        "Marcelo Salas"
+      ],
+      "answer": 0,
+      "why": "Alexis Sánchez lidera los goles de La Roja."
+    },
+    {
+      "id": "es20",
+      "category": "stats",
+      "difficulty": "media",
+      "q": "¿Qué selección ganó la Copa América 2024?",
+      "options": [
+        "Argentina",
+        "Colombia",
+        "Uruguay",
+        "Brasil"
+      ],
+      "answer": 0,
+      "why": "Argentina se impuso a Colombia en la final de la Copa América 2024."
+    }
+  ],
+  "lang": "es"
+}
