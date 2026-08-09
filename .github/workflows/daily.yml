@@ -37,6 +37,10 @@ jobs:
         working-directory: tools
         run: node snapshot.js --lang=en
 
+      - name: Clone snapshot to all languages
+        working-directory: tools
+        run: node sync-snapshots.js
+
       - name: Publish prediction + standings posts (EN)
         working-directory: tools
         run: |
@@ -48,8 +52,14 @@ jobs:
         working-directory: tools
         run: node publisher.js --lang=en --quiz
 
-      - name: Push snapshot to static host
-        # Set up after choosing your static host (GitHub Pages / S3 / Cloudflare R2 / Firebase Hosting).
+      - name: Commit fresh snapshots
         run: |
-          echo "Upload data/snapshot/snapshot.json to your static CDN so the app can read it:"
-          echo "  URL: https://<cdn>/arena/data/snapshot.json"
+          git config user.name "golevo-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/snapshot app/data
+          if git diff --cached --quiet; then
+            echo "No snapshot changes"
+          else
+            git commit -m "chore: refresh daily snapshots ($(date -u +%Y-%m-%d))"
+            git push origin HEAD
+          fi

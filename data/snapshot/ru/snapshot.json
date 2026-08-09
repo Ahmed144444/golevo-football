@@ -1,0 +1,331 @@
+{
+  "dataAsOf": "2026-08-08T08:00:00.000Z",
+  "generatedAt": "2026-08-08T08:00:00.000Z",
+  "source": "football-data.org",
+  "competitions": [
+    "PL",
+    "PD",
+    "BL1",
+    "SA",
+    "FL1"
+  ],
+  "fixtures": [
+    {
+      "id": "1",
+      "league": "PL",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "date": "2026-08-08T14:00:00Z",
+      "result": null
+    },
+    {
+      "id": "2",
+      "league": "PL",
+      "home": "Manchester City",
+      "away": "Liverpool",
+      "date": "2026-08-08T16:30:00Z",
+      "result": null
+    },
+    {
+      "id": "3",
+      "league": "PD",
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "date": "2026-08-08T19:00:00Z",
+      "result": null
+    },
+    {
+      "id": "4",
+      "league": "PD",
+      "home": "Barcelona",
+      "away": "Sevilla",
+      "date": "2026-08-08T21:00:00Z",
+      "result": null
+    },
+    {
+      "id": "5",
+      "league": "BL1",
+      "home": "Bayern Munich",
+      "away": "Borussia Dortmund",
+      "date": "2026-08-08T17:30:00Z",
+      "result": null
+    },
+    {
+      "id": "6",
+      "league": "SA",
+      "home": "Inter",
+      "away": "Juventus",
+      "date": "2026-08-08T19:45:00Z",
+      "result": null
+    },
+    {
+      "id": "7",
+      "league": "FL1",
+      "home": "Paris Saint-Germain",
+      "away": "Marseille",
+      "date": "2026-08-08T20:45:00Z",
+      "result": null
+    }
+  ],
+  "standings": [
+    {
+      "league": "PL",
+      "pos": 1,
+      "team": "Manchester City",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 5,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 2,
+      "team": "Arsenal",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 3,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 3,
+      "team": "Liverpool",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PL",
+      "pos": 4,
+      "team": "Chelsea",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": 0,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 1,
+      "team": "Real Madrid",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "league": "PD",
+      "pos": 2,
+      "team": "Barcelona",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PD",
+      "pos": 3,
+      "team": "Atlético Madrid",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": -1,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 4,
+      "team": "Sevilla",
+      "played": 2,
+      "won": 0,
+      "drawn": 1,
+      "lost": 1,
+      "gd": -2,
+      "points": 1
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "g1",
+      "category": "player",
+      "difficulty": "easy",
+      "q": "Какой игрок выиграл больше всего «Золотых мячей»?",
+      "options": [
+        "Лионель Месси",
+        "Криштиану Роналду",
+        "Мишель Платини",
+        "Зинедин Зидан"
+      ],
+      "answer": 0,
+      "why": "Месси выигрывал награду 8 раз — больше любого другого игрока."
+    },
+    {
+      "id": "g2",
+      "category": "player",
+      "difficulty": "easy",
+      "q": "За какую страну выступает Килиан Мбаппе на международном уровне?",
+      "options": [
+        "Бельгия",
+        "Франция",
+        "Испания",
+        "Португалия"
+      ],
+      "answer": 1,
+      "why": "Мбаппе играет за Францию и выиграл чемпионат мира 2018 года."
+    },
+    {
+      "id": "g6",
+      "category": "player",
+      "difficulty": "hard",
+      "q": "Какой игрок забил больше всего голов в Лиге чемпионов УЕФА?",
+      "options": [
+        "Криштиану Роналду",
+        "Лионель Месси",
+        "Роберт Левандовски",
+        "Карим Бензема"
+      ],
+      "answer": 0,
+      "why": "Роналду лидирует в турнире со 140 голами."
+    },
+    {
+      "id": "g7",
+      "category": "clubs",
+      "difficulty": "easy",
+      "q": "Какой клуб играет на «Сантьяго Бернабеу»?",
+      "options": [
+        "Реал Мадрид",
+        "Барселона",
+        "Атлетико Мадрид",
+        "Севилья"
+      ],
+      "answer": 0,
+      "why": "«Бернабеу» — домашний стадион «Реал Мадрида»."
+    },
+    {
+      "id": "g8",
+      "category": "clubs",
+      "difficulty": "easy",
+      "q": "Какой английский клуб называют «Красными дьяволами»?",
+      "options": [
+        "Ливерпуль",
+        "Манчестер Юнайтед",
+        "Арсенал",
+        "Челси"
+      ],
+      "answer": 1,
+      "why": "«Манчестер Юнайтед» известен как «Красные дьяволы»."
+    },
+    {
+      "id": "g9",
+      "category": "clubs",
+      "difficulty": "medium",
+      "q": "Какой клуб выигрывал Лигу чемпионов УЕФА чаще всех?",
+      "options": [
+        "Реал Мадрид",
+        "Милан",
+        "Бавария",
+        "Ливерпуль"
+      ],
+      "answer": 0,
+      "why": "«Реал Мадрид» выиграл турнир рекордные 15 раз."
+    },
+    {
+      "id": "g13",
+      "category": "world",
+      "difficulty": "easy",
+      "q": "Какая страна выигрывала чемпионат мира FIFA чаще всех?",
+      "options": [
+        "Бразилия",
+        "Германия",
+        "Италия",
+        "Аргентина"
+      ],
+      "answer": 0,
+      "why": "Бразилия выигрывала чемпионат мира 5 раз."
+    },
+    {
+      "id": "g15",
+      "category": "world",
+      "difficulty": "medium",
+      "q": "Какая сборная выиграла чемпионат Европы УЕФА 2024?",
+      "options": [
+        "Испания",
+        "Англия",
+        "Франция",
+        "Италия"
+      ],
+      "answer": 0,
+      "why": "Испания обыграла Англию со счётом 2:1 в финале Евро-2024."
+    },
+    {
+      "id": "g16",
+      "category": "world",
+      "difficulty": "medium",
+      "q": "Какая страна принимала чемпионат мира 2018 года?",
+      "options": [
+        "Россия",
+        "Катар",
+        "Бразилия",
+        "ЮАР"
+      ],
+      "answer": 0,
+      "why": "Россия принимала чемпионат мира 2018 года, который выиграла Франция."
+    },
+    {
+      "id": "g19",
+      "category": "stats",
+      "difficulty": "easy",
+      "q": "Сколько игроков одной команды находится на поле?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "why": "Каждая команда играет в составе 11 игроков, включая вратаря."
+    },
+    {
+      "id": "g20",
+      "category": "stats",
+      "difficulty": "easy",
+      "q": "Сколько очков получает команда за победу в большинстве лиг?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "why": "Победа приносит 3 очка практически во всех крупных лигах."
+    },
+    {
+      "id": "g22",
+      "category": "stats",
+      "difficulty": "medium",
+      "q": "Кто является рекордсменом по голевым передачам в истории АПЛ?",
+      "options": [
+        "Райан Гиггз",
+        "Кевин Де Брёйне",
+        "Сеск Фабрегас",
+        "Уэйн Руни"
+      ],
+      "answer": 0,
+      "why": "Райан Гиггз сделал 162 голевые передачи в АПЛ."
+    }
+  ],
+  "lang": "ru"
+}

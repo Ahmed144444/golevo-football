@@ -47,6 +47,48 @@ window.ARENA.config = {
       "name": "Deutsch",
       "dir": "ltr",
       "title": "Golevo — Fußball-Tipps, Quiz & Challenges"
+    },
+    "it": {
+      "path": "/it/",
+      "flag": "🇮🇹",
+      "name": "Italiano",
+      "dir": "ltr",
+      "title": "Golevo — Pronostici, Quiz e Sfide di Calcio"
+    },
+    "tr": {
+      "path": "/tr/",
+      "flag": "🇹🇷",
+      "name": "Türkçe",
+      "dir": "ltr",
+      "title": "Golevo — Futbol Tahminleri, Bilgi Yarışması ve Meydan Okumalar"
+    },
+    "id": {
+      "path": "/id/",
+      "flag": "🇮🇩",
+      "name": "Bahasa Indonesia",
+      "dir": "ltr",
+      "title": "Golevo — Prediksi, Kuis dan Tantangan Sepak Bola"
+    },
+    "nl": {
+      "path": "/nl/",
+      "flag": "🇳🇱",
+      "name": "Nederlands",
+      "dir": "ltr",
+      "title": "Golevo — Voetbalvoorspellingen, Quiz en Uitdagingen"
+    },
+    "pl": {
+      "path": "/pl/",
+      "flag": "🇵🇱",
+      "name": "Polski",
+      "dir": "ltr",
+      "title": "Golevo — Typy Piłkarskie, Quiz i Wyzwania"
+    },
+    "ru": {
+      "path": "/ru/",
+      "flag": "🇷🇺",
+      "name": "Русский",
+      "dir": "ltr",
+      "title": "Голево — Футбольные прогнозы, викторины и челленджи"
     }
   },
   "app": {

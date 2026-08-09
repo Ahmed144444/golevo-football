@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+<title>Golevo — Futbol Tahminleri, Bilgi Yarışması ve Meydan Okumalar</title>
+<meta name="description" content="Global futbol tahminleri, bilgi yarışması ve canlı meydan okumalar. Ücretsiz oyna."/>
+<link rel="stylesheet" href="/css/site.css"/>
+<link rel="stylesheet" href="/css/app.css"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Golevo",
+  "url": "https://golevo-football.web.app/",
+  "description": "Global football predictions, trivia and live challenge rooms in six languages."
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="site-logo" href="/">Gole<em>vo</em></a>
+      <p class="site-tagline">Futbol tahminleri, bilgi yarışması ve meydan okumalar</p>
+    </div>
+  </div>
+  <div class="topads"><div class="ad-slot ad-slot-header" id="ad-slot-header"></div></div>
+</header>
+
+<div id="app-root" data-locale="tr" data-dir="ltr"></div>
+
+<div class="content-grid">
+  <main class="main-col">
+    <div class="ad-slot ad-slot-incontent" id="ad-slot-incontent"></div>
+  </main>
+  <aside class="side-col">
+    <div class="ad-slot ad-slot-sidebar" id="ad-slot-sidebar"></div>
+    <div class="widget">
+      <h2 class="title">Challenge Room</h2>
+      <button class="arena-btn" data-arena-action="create-room">Create room</button>
+      <button class="arena-btn arena-btn--ghost" data-arena-action="join-room">Join</button>
+    </div>
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-ads"><div class="ad-slot ad-slot-footer" id="ad-slot-footer"></div></div>
+  <div class="footer-meta">
+    <p>&copy; Golevo — © Golevo — yalnızca eğlence içeriği. 18+. Sorumlu oynayın.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  window.__SNAPSHOT__ = '/data/tr/snapshot.json';
+  var scripts = ['/js/config.js','/js/lang/tr.js','/js/i18n.js','/js/api.js','/js/firebase.js','/js/data/countries.js','/js/data/clubs.js','/js/data/players.js','/js/game/fx.js','/js/game/profile.js','/js/game/games.js','/js/game/flags.js','/js/game/clubgame.js','/js/game/playerle.js','/js/game/penalty.js','/js/game/memory.js','/js/game/daily.js','/js/game/hub.js','/js/game/predictions.js','/js/game/trivia.js','/js/game/rooms.js','/js/game/leaderboard.js','/js/game/standings.js','/js/main.js'];
+  var i = 0;
+  function next() {
+    if (i >= scripts.length) return;
+    var s = document.createElement('script');
+    s.src = scripts[i++];
+    s.async = false;
+    s.onload = function () { if (i === 1 && window.ARENA && window.ARENA.config && window.__SNAPSHOT__) window.ARENA.config.app.dataSnapshotUrl = window.__SNAPSHOT__; next(); };
+    s.onerror = next;
+    document.body.appendChild(s);
+  }
+  next();
+})();
+</script>
+</body>
+</html>

@@ -29,14 +29,13 @@
   i18n.renderSwitcher(elLang, locale, currentPath);
   try { i18n.injectHreflang(locale, currentPath); } catch (e) {}
 
-  var tabs = [
-    { id: 'predictions', label: t('nav.predictions') },
-    { id: 'trivia', label: t('nav.trivia') },
-    { id: 'standings', label: t('nav.standings') },
-    { id: 'board', label: t('nav.leaderboard') }
-  ];
+var tabs = [
+{ id: 'play', label: t('nav.play') },
+{ id: 'standings', label: t('nav.standings') },
+{ id: 'board', label: t('nav.leaderboard') }
+];
 
-  var active = 'predictions';
+var active = 'play';
 
   function setActive(id) {
     active = id;
@@ -62,9 +61,10 @@
     return window.ARENA._snapshot ? Promise.resolve(window.ARENA._snapshot) : window.ARENA.api.getSnapshot().then(function (s) { window.ARENA._snapshot = s; return s; });
   }
 
-  function show(view) {
-    setActive(view);
-    elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
+function show(view) {
+setActive(view);
+if (view === 'play') { window.ARENA.hub.show(); return; }
+elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
     snapshotLoaded().then(function (snap) {
       switch (view) {
         case 'predictions': renderPredictions(snap); break;
@@ -101,18 +101,7 @@
   }
 
   function renderStandings(snap) {
-    var rows = snap.standings || [];
-    if (!rows.length) {
-      elView.innerHTML = '<div class="arena-panel"><h3>' + t('standings.title') + '</h3><p class="arena-muted">' + t('board.empty') + '</p></div>';
-      return;
-    }
-    var html = '<div class="arena-panel"><h3>' + t('standings.title') + '</h3><table style="width:100%;border-collapse:collapse;font-size:14px">'
-      + '<tr><th style="text-align:start">#</th><th style="text-align:start">' + t('standings.team') + '</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr>';
-    rows.slice(0, 20).forEach(function (r) {
-      html += '<tr style="border-top:1px solid var(--line)"><td>' + r.pos + '</td><td>' + r.team + '</td><td style="text-align:center">' + r.played + '</td><td style="text-align:center">' + r.won + '</td><td style="text-align:center">' + r.drawn + '</td><td style="text-align:center">' + r.lost + '</td><td style="text-align:center">' + r.gd + '</td><td style="text-align:center;font-weight:700">' + r.points + '</td></tr>';
-    });
-    html += '</table><p class="arena-muted" style="margin-block-start:8px">' + (snap.dataAsOf ? t('standings.asOf') + ' ' + snap.dataAsOf : '') + '</p></div>';
-    elView.innerHTML = html;
+    window.ARENA.standings.render(elView, snap);
   }
 
   function renderBoard() {
@@ -328,11 +317,13 @@
     }).catch(function () {});
   }
 
-  /* ---- Boot ---- */
-  renderNav();
-  show(active);
-  wireSidebarActions();
-  hideAdsForPremium();
+/* ---- Boot ---- */
+window.ARENA.nav = { show: show, setActive: setActive };
+window.ARENA.hub.attach(elView);
+renderNav();
+show(active);
+wireSidebarActions();
+hideAdsForPremium();
 
   window.addEventListener('hashchange', function () {
     var v = window.location.hash.replace('#', '');

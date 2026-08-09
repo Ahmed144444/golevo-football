@@ -1,0 +1,331 @@
+{
+  "dataAsOf": "2026-08-08T08:00:00.000Z",
+  "generatedAt": "2026-08-08T08:00:00.000Z",
+  "source": "football-data.org",
+  "competitions": [
+    "PL",
+    "PD",
+    "BL1",
+    "SA",
+    "FL1"
+  ],
+  "fixtures": [
+    {
+      "id": "1",
+      "league": "PL",
+      "home": "Arsenal",
+      "away": "Chelsea",
+      "date": "2026-08-08T14:00:00Z",
+      "result": null
+    },
+    {
+      "id": "2",
+      "league": "PL",
+      "home": "Manchester City",
+      "away": "Liverpool",
+      "date": "2026-08-08T16:30:00Z",
+      "result": null
+    },
+    {
+      "id": "3",
+      "league": "PD",
+      "home": "Real Madrid",
+      "away": "Atlético Madrid",
+      "date": "2026-08-08T19:00:00Z",
+      "result": null
+    },
+    {
+      "id": "4",
+      "league": "PD",
+      "home": "Barcelona",
+      "away": "Sevilla",
+      "date": "2026-08-08T21:00:00Z",
+      "result": null
+    },
+    {
+      "id": "5",
+      "league": "BL1",
+      "home": "Bayern Munich",
+      "away": "Borussia Dortmund",
+      "date": "2026-08-08T17:30:00Z",
+      "result": null
+    },
+    {
+      "id": "6",
+      "league": "SA",
+      "home": "Inter",
+      "away": "Juventus",
+      "date": "2026-08-08T19:45:00Z",
+      "result": null
+    },
+    {
+      "id": "7",
+      "league": "FL1",
+      "home": "Paris Saint-Germain",
+      "away": "Marseille",
+      "date": "2026-08-08T20:45:00Z",
+      "result": null
+    }
+  ],
+  "standings": [
+    {
+      "league": "PL",
+      "pos": 1,
+      "team": "Manchester City",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 5,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 2,
+      "team": "Arsenal",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 3,
+      "points": 6
+    },
+    {
+      "league": "PL",
+      "pos": 3,
+      "team": "Liverpool",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PL",
+      "pos": 4,
+      "team": "Chelsea",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": 0,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 1,
+      "team": "Real Madrid",
+      "played": 2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "league": "PD",
+      "pos": 2,
+      "team": "Barcelona",
+      "played": 2,
+      "won": 1,
+      "drawn": 1,
+      "lost": 0,
+      "gd": 2,
+      "points": 4
+    },
+    {
+      "league": "PD",
+      "pos": 3,
+      "team": "Atlético Madrid",
+      "played": 2,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1,
+      "gd": -1,
+      "points": 3
+    },
+    {
+      "league": "PD",
+      "pos": 4,
+      "team": "Sevilla",
+      "played": 2,
+      "won": 0,
+      "drawn": 1,
+      "lost": 1,
+      "gd": -2,
+      "points": 1
+    }
+  ],
+  "questionBank": [
+    {
+      "id": "g1",
+      "category": "player",
+      "difficulty": "easy",
+      "q": "Quale calciatore ha vinto più Palloni d'Oro?",
+      "options": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Michel Platini",
+        "Zinedine Zidane"
+      ],
+      "answer": 0,
+      "why": "Messi ha vinto il premio 8 volte, più di ogni altro calciatore."
+    },
+    {
+      "id": "g2",
+      "category": "player",
+      "difficulty": "easy",
+      "q": "Quale nazionale rappresenta Kylian Mbappé a livello internazionale?",
+      "options": [
+        "Belgio",
+        "Francia",
+        "Spagna",
+        "Portogallo"
+      ],
+      "answer": 1,
+      "why": "Mbappé gioca per la Francia e ha vinto i Mondiali del 2018."
+    },
+    {
+      "id": "g6",
+      "category": "player",
+      "difficulty": "hard",
+      "q": "Quale calciatore ha segnato più gol nella UEFA Champions League?",
+      "options": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Robert Lewandowski",
+        "Karim Benzema"
+      ],
+      "answer": 0,
+      "why": "Ronaldo guida la competizione con 140 gol."
+    },
+    {
+      "id": "g7",
+      "category": "clubs",
+      "difficulty": "easy",
+      "q": "Quale club gioca al Santiago Bernabéu?",
+      "options": [
+        "Real Madrid",
+        "Barcellona",
+        "Atlético Madrid",
+        "Siviglia"
+      ],
+      "answer": 0,
+      "why": "Il Bernabéu è lo stadio di casa del Real Madrid."
+    },
+    {
+      "id": "g8",
+      "category": "clubs",
+      "difficulty": "easy",
+      "q": "Quale club inglese è soprannominato 'The Red Devils'?",
+      "options": [
+        "Liverpool",
+        "Manchester United",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "answer": 1,
+      "why": "Il Manchester United è noto come Red Devils."
+    },
+    {
+      "id": "g9",
+      "category": "clubs",
+      "difficulty": "medium",
+      "q": "Quale club ha vinto più titoli di UEFA Champions League?",
+      "options": [
+        "Real Madrid",
+        "AC Milan",
+        "Bayern Monaco",
+        "Liverpool"
+      ],
+      "answer": 0,
+      "why": "Il Real Madrid ha vinto la competizione 15 volte, un record."
+    },
+    {
+      "id": "g13",
+      "category": "world",
+      "difficulty": "easy",
+      "q": "Quale nazione ha vinto più Coppe del Mondo FIFA?",
+      "options": [
+        "Brasile",
+        "Germania",
+        "Italia",
+        "Argentina"
+      ],
+      "answer": 0,
+      "why": "Il Brasile ha vinto 5 Coppe del Mondo."
+    },
+    {
+      "id": "g15",
+      "category": "world",
+      "difficulty": "medium",
+      "q": "Quale nazionale ha vinto gli Europei 2024?",
+      "options": [
+        "Spagna",
+        "Inghilterra",
+        "Francia",
+        "Italia"
+      ],
+      "answer": 0,
+      "why": "La Spagna ha battuto l'Inghilterra 2-1 in finale a Euro 2024."
+    },
+    {
+      "id": "g16",
+      "category": "world",
+      "difficulty": "medium",
+      "q": "Quale paese ha ospitato i Mondiali del 2018?",
+      "options": [
+        "Russia",
+        "Qatar",
+        "Brasile",
+        "Sudafrica"
+      ],
+      "answer": 0,
+      "why": "La Russia ha ospitato i Mondiali 2018, vinti dalla Francia."
+    },
+    {
+      "id": "g19",
+      "category": "stats",
+      "difficulty": "easy",
+      "q": "Quanti giocatori scendono in campo per ogni squadra?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "answer": 1,
+      "why": "Ogni squadra schiera 11 giocatori, portiere compreso."
+    },
+    {
+      "id": "g20",
+      "category": "stats",
+      "difficulty": "easy",
+      "q": "Quanti punti vale una vittoria nella maggior parte dei campionati?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "why": "Una vittoria vale 3 punti in quasi tutti i campionati principali."
+    },
+    {
+      "id": "g22",
+      "category": "stats",
+      "difficulty": "medium",
+      "q": "Chi detiene il record di assist nella storia della Premier League?",
+      "options": [
+        "Ryan Giggs",
+        "Kevin De Bruyne",
+        "Cesc Fàbregas",
+        "Wayne Rooney"
+      ],
+      "answer": 0,
+      "why": "Ryan Giggs ha totalizzato 162 assist in Premier League."
+    }
+  ],
+  "lang": "it"
+}
