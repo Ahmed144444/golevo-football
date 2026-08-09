@@ -74,6 +74,14 @@
     if (res.levelUp) msg += ' · ' + t('game.levelUp') + ' ' + res.level + '!';
     G.toast(msg, 'xp');
     if (res.levelUp) { window.ARENA.fx.win(); window.ARENA.fx.confetti(120); }
+    /* Push the earned XP to the global boards (season + today). Offline-safe. */
+    try {
+      var pts = res.gained || xp;
+      window.ARENA.auth.signIn().then(function (u) {
+        window.ARENA.leaderboard.submitScore(u.uid, u.name, pts, 'season');
+        window.ARENA.leaderboard.submitScore(u.uid, u.name, pts, 'daily');
+      }).catch(function () {});
+    } catch (e) {}
     return res;
   };
 

@@ -3,6 +3,7 @@
 (function () {
   var cfg = window.ARENA.config.firebase;
   var ready = false;
+  var started = false;
   var pending = [];
   var fb = null;
 
@@ -11,13 +12,15 @@
   }
 
   function loadSDK() {
+    if (started) return ready ? Promise.resolve(fb) : new Promise(function (resolve) { pending.push(resolve); });
+    started = true;
     return new Promise(function (resolve, reject) {
       if (ready) return resolve(fb);
       if (window.firebase) {
         var app = window.firebase.initializeApp(cfg);
         fb = { app: app, auth: window.firebase.auth(app), db: window.firebase.database(app) };
         ready = true;
-        pending.forEach(function (fn) { fn(); });
+        pending.forEach(function (fn) { fn(fb); });
         return resolve(fb);
       }
       var scripts = [
@@ -32,7 +35,7 @@
             var app = window.firebase.initializeApp(cfg);
             fb = { app: app, auth: window.firebase.auth(app), db: window.firebase.database(app) };
             ready = true;
-            pending.forEach(function (fn) { fn(); });
+            pending.forEach(function (fn) { fn(fb); });
             resolve(fb);
           } catch (e) { reject(e); }
           return;
@@ -54,9 +57,11 @@
   }
 
   function whenReady() {
+    if (ready) return Promise.resolve(fb);
+    if (!started && hasConfig()) loadSDK();
     return new Promise(function (resolve) {
       if (ready) return resolve(fb);
-      pending.push(function () { resolve(fb); });
+      pending.push(function (f) { resolve(f); });
     });
   }
 
@@ -87,6 +92,6 @@
     });
   }
 
-  window.ARENA.fb = { init: init, ensureUser: ensureUser, displayName: displayName, setName: setName, isPremium: isPremium, hasConfig: hasConfig };
+  window.ARENA.fb = { init: init, whenReady: whenReady, ensureUser: ensureUser, displayName: displayName, setName: setName, isPremium: isPremium, hasConfig: hasConfig };
 })();
 

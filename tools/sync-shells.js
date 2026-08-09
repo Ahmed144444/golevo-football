@@ -6,35 +6,56 @@ const path = require('path');
 
 const APP = path.join(__dirname, '..', 'app');
 
+/* Core infra (loaded first, in dependency order). */
 const CORE_SCRIPTS = [
-  '/js/config.js',
-  '/js/i18n.js',
-  '/js/api.js',
-  '/js/firebase.js',
-  '/js/data/countries.js',
-  '/js/data/clubs.js',
-  '/js/data/players.js',
-  '/js/game/fx.js',
-  '/js/game/profile.js',
-  '/js/game/games.js',
-  '/js/game/flags.js',
-  '/js/game/clubgame.js',
-  '/js/game/playerle.js',
-  '/js/game/penalty.js',
-  '/js/game/memory.js',
-  '/js/game/daily.js',
-  '/js/game/hub.js',
-  '/js/game/predictions.js',
-  '/js/game/trivia.js',
-  '/js/game/rooms.js',
-  '/js/game/leaderboard.js',
-  '/js/game/standings.js',
-  '/js/main.js'
+  '/js/core/config.js',
+  '/js/core/i18n.js',
+  '/js/core/api.js',
+  '/js/core/firebase.js',
+  '/js/core/fx.js',
+  '/js/core/util.js',
+  /* Data models */
+  '/js/features/data/countries.js',
+  '/js/features/data/clubs.js',
+  '/js/features/data/players.js',
+  /* Auth + profile */
+  '/js/features/auth/auth.models.js',
+  '/js/features/auth/auth.service.js',
+  '/js/features/profile/profile.service.js',
+  '/js/features/profile/profile.controller.js',
+  /* Leaderboard */
+  '/js/features/leaderboard/leaderboard.models.js',
+  '/js/features/leaderboard/leaderboard.service.js',
+  '/js/features/leaderboard/leaderboard.controller.js',
+  /* Rooms */
+  '/js/features/rooms/rooms.models.js',
+  '/js/features/rooms/rooms.service.js',
+  '/js/features/rooms/rooms.controller.js',
+  /* Standings */
+  '/js/features/standings/standings.service.js',
+  '/js/features/standings/standings.controller.js',
+  /* Predictions */
+  '/js/features/predictions/predictions.service.js',
+  '/js/features/predictions/predictions.controller.js',
+  /* Mini-games */
+  '/js/features/games/games.service.js',
+  '/js/features/games/flags.controller.js',
+  '/js/features/games/clubs.controller.js',
+  '/js/features/games/playerle.controller.js',
+  '/js/features/games/penalty.controller.js',
+  '/js/features/games/memory.controller.js',
+  '/js/features/games/daily.controller.js',
+  '/js/features/games/trivia.controller.js',
+  '/js/features/games/rapid.controller.js',
+  '/js/features/games/clash.controller.js',
+  '/js/features/games/hub.controller.js',
+  /* Boot */
+  '/js/core/boot.js'
 ];
 
 function scriptsFor(lang) {
-  const out = ['/js/config.js', '/js/lang/' + lang + '.js', '/js/i18n.js'];
-  return out.concat(CORE_SCRIPTS.filter(s => s !== '/js/config.js' && s !== '/js/i18n.js'));
+  const out = ['/js/core/config.js', '/js/lang/' + lang + '.js', '/js/core/i18n.js'];
+  return out.concat(CORE_SCRIPTS.filter(s => s !== '/js/core/config.js' && s !== '/js/core/i18n.js'));
 }
 
 const META = {
@@ -118,8 +139,8 @@ existing.forEach(lang => {
   if (!fs.existsSync(file)) { console.log('SKIP ' + file + ' (missing)'); return; }
   let html = fs.readFileSync(file, 'utf8');
   const langFile = '/js/lang/' + lang + '.js';
-  const newList = ['/js/config.js', langFile, '/js/i18n.js'].concat(
-    CORE_SCRIPTS.filter(s => s !== '/js/config.js' && s !== '/js/i18n.js')
+  const newList = ['/js/core/config.js', langFile, '/js/core/i18n.js'].concat(
+    CORE_SCRIPTS.filter(s => s !== '/js/core/config.js' && s !== '/js/core/i18n.js')
   );
   const listStr = newList.map(s => "'" + s + "'").join(',');
   html = html.replace(/var scripts = \[[^\]]*\];/, 'var scripts = [' + listStr + '];');

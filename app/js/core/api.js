@@ -40,6 +40,26 @@
     return getJSON(cfg.app.dataSnapshotUrl, 30 * 60 * 1000);
   }
 
+  /* Force a fresh snapshot fetch (skips the local cache TTL). */
+  function refreshSnapshot() {
+    var cfg = window.ARENA.config;
+    try {
+      var all = JSON.parse(window.localStorage.getItem(STORE) || '{}');
+      delete all[cfg.app.dataSnapshotUrl];
+      window.localStorage.setItem(STORE, JSON.stringify(all));
+    } catch (e) {}
+    return getSnapshot();
+  }
+
+  /* Is the snapshot older than a threshold (default 24h)? */
+  function isStale(snap, hours) {
+    hours = hours || 24;
+    var asOf = snap && snap.dataAsOf;
+    if (!asOf) return false;
+    var age = Date.now() - new Date(asOf).getTime();
+    return age > hours * 60 * 60 * 1000;
+  }
+
   /* Live refresh only when a server-side endpoint is configured (Cloudflare Worker proxy). */
   function getLive(path) {
     var cfg = window.ARENA.config;
@@ -55,6 +75,6 @@
     return Math.round(diff / 86400) + 'd';
   }
 
-  window.ARENA.api = { getJSON: getJSON, getSnapshot: getSnapshot, getLive: getLive, timeAgo: timeAgo };
+  window.ARENA.api = { getJSON: getJSON, getSnapshot: getSnapshot, refreshSnapshot: refreshSnapshot, isStale: isStale, getLive: getLive, timeAgo: timeAgo };
 })();
 

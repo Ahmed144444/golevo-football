@@ -1,13 +1,7 @@
-/* Golevo — league standings with team badges. */
+/* Golevo — standings controller: league tabs + team table. Data in standings.service.js. */
 (function () {
+  var S = window.ARENA.standingsService;
   var t = function () { return window.ARENA.i18n.t.apply(null, arguments); };
-  var LEAGUES = [
-    { id: 'PL', name: 'Premier League' },
-    { id: 'PD', name: 'La Liga' },
-    { id: 'BL1', name: 'Bundesliga' },
-    { id: 'SA', name: 'Serie A' },
-    { id: 'FL1', name: 'Ligue 1' }
-  ];
 
   function render(el, snap) {
     var rows = (snap && snap.standings) || [];
@@ -16,11 +10,10 @@
       return;
     }
     var selected = 'PL';
-    var allLeagues = [];
-    rows.forEach(function (r) { if (allLeagues.indexOf(r.league) < 0) allLeagues.push(r.league); });
+    var allLeagues = S.leaguesIn(snap);
 
     function draw() {
-      var list = rows.filter(function (r) { return r.league === selected; }).sort(function (a, b) { return (a.pos || 0) - (b.pos || 0); });
+      var list = S.rowsFor(snap, selected);
       var html = '<div class="arena-panel"><h3>' + t('standings.title') + '</h3>'
         + '<div class="league-tabs">'
         + allLeagues.map(function (lg) {
@@ -52,5 +45,5 @@
     draw();
   }
 
-  window.ARENA.standings = { render: render, leagues: LEAGUES };
+  window.ARENA.standings = { render: render, leagues: S.leagues };
 })();

@@ -1,126 +1,14 @@
-/* Golevo — bootstrap: nav, language switcher, views (Predictions / Trivia / Standings / Board), rooms. */
+/* Golevo — rooms controller: lobby, rounds, live results UI. Data via rooms.service.js. */
 (function () {
-  var cfg = window.ARENA.config;
-  var i18n = window.ARENA.i18n;
-  var t = i18n.t;
-
-  var root = document.getElementById('app-root');
-  if (!root) return;
-
-  var locale = root.getAttribute('data-locale') || cfg.defaultLang;
-  var dir = root.getAttribute('data-dir') || 'ltr';
-  if (document.documentElement.getAttribute('dir') !== dir) document.documentElement.setAttribute('dir', dir);
-  window.ARENA_LANG.current = i18n.setLocale(locale);
-
-  var currentPath = window.location.pathname;
-
-  var elNav = document.createElement('nav');
-  elNav.className = 'app-nav';
-  root.appendChild(elNav);
-
-  var elLang = document.createElement('div');
-  elLang.className = 'lang-switcher';
-  root.appendChild(elLang);
-
-  var elView = document.createElement('div');
-  elView.id = 'arena-view';
-  root.appendChild(elView);
-
-  i18n.renderSwitcher(elLang, locale, currentPath);
-  try { i18n.injectHreflang(locale, currentPath); } catch (e) {}
-
-var tabs = [
-{ id: 'play', label: t('nav.play') },
-{ id: 'standings', label: t('nav.standings') },
-{ id: 'board', label: t('nav.leaderboard') }
-];
-
-var active = 'play';
-
-  function setActive(id) {
-    active = id;
-    elNav.querySelectorAll('a').forEach(function (a) {
-      a.classList.toggle('active', a.getAttribute('data-view') === id);
-    });
-  }
-
-  function renderNav() {
-    elNav.innerHTML = tabs.map(function (tab) {
-      return '<a href="#' + tab.id + '" data-view="' + tab.id + '">' + tab.label + '</a>';
-    }).join('');
-    elNav.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        e.preventDefault();
-        window.location.hash = a.getAttribute('data-view');
-        show(a.getAttribute('data-view'));
-      });
-    });
-  }
-
-  function snapshotLoaded() {
-    return window.ARENA._snapshot ? Promise.resolve(window.ARENA._snapshot) : window.ARENA.api.getSnapshot().then(function (s) { window.ARENA._snapshot = s; return s; });
-  }
-
-function show(view) {
-setActive(view);
-if (view === 'play') { window.ARENA.hub.show(); return; }
-elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
-    snapshotLoaded().then(function (snap) {
-      switch (view) {
-        case 'predictions': renderPredictions(snap); break;
-        case 'trivia': renderTrivia(snap); break;
-        case 'standings': renderStandings(snap); break;
-        case 'board': renderBoard(); break;
-      }
-    }).catch(function (err) {
-      elView.innerHTML = '<div class="arena-panel"><h3>' + t('error.title') + '</h3><p class="arena-muted">' + t('error.data') + '</p></div>';
-      console.error(err);
-    });
-  }
-
-  function renderPredictions(snap) {
-    window.ARENA.predictions.render(snap, elView, { locale: locale, limit: 12 });
-  }
-
-  function renderTrivia(snap) {
-    var qs = window.ARENA.trivia.pickQuestionBank(snap, null, 10);
-    if (!qs.length) {
-      elView.innerHTML = '<div class="arena-panel"><h3>' + t('quiz.title') + '</h3><p class="arena-muted">' + t('board.empty') + '</p></div>';
-      return;
-    }
-    elView.innerHTML = '<div class="arena-panel"><h3>' + t('quiz.title') + '</h3><p class="arena-muted">' + t('quiz.hint') + '</p><button class="arena-btn" id="quiz-start">' + t('quiz.start') + '</button></div>';
-    document.getElementById('quiz-start').addEventListener('click', function () {
-      window.ARENA.trivia.render(elView, qs, {
-        onFinish: function (score, total, results) {
-          window.ARENA.fb.hasConfig() && window.ARENA.fb.ensureUser().then(function (u) {
-            window.ARENA.leaderboard.submitScore(u.uid, window.ARENA.fb.displayName(u), score, 'daily');
-          }).catch(function () {});
-        }
-      });
-    });
-  }
-
-  function renderStandings(snap) {
-    window.ARENA.standings.render(elView, snap);
-  }
-
-  function renderBoard() {
-    if (!window.ARENA.fb.hasConfig()) {
-      elView.innerHTML = '<div class="arena-panel"><h3>' + t('board.title') + '</h3><p class="arena-muted">' + t('board.soon') + '</p></div>';
-      return;
-    }
-    elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
-    window.ARENA.leaderboard.readTop('daily', 20).then(function (rows) {
-      window.ARENA.leaderboard.render(elView, rows);
-    }).catch(function () {
-      elView.innerHTML = '<div class="arena-panel"><h3>' + t('board.title') + '</h3><p class="arena-muted">' + t('board.soon') + '</p></div>';
-    });
-  }
-
-  /* ---- Room flow (sidebar buttons + in-app tabs) ---- */
+  var UI = window.ARENA.roomsUi = {};
+  var t = function () { return window.ARENA.i18n.t.apply(null, arguments); };
+  var root = null;
   var roomState = { code: null, players: null, myUid: null, name: null };
 
+  UI.attach = function (el) { root = el; };
+
   function roomPanel() {
+    if (!root) return null;
     var panel = document.createElement('div');
     panel.className = 'arena-panel';
     panel.id = 'room-panel';
@@ -128,7 +16,19 @@ elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
     return panel;
   }
 
-  function renderRoomHome(panel) {
+  function snapshotLoaded() {
+    return window.ARENA._snapshot ? Promise.resolve(window.ARENA._snapshot) : window.ARENA.api.getSnapshot().then(function (s) { window.ARENA._snapshot = s; return s; });
+  }
+
+  function ensureName() {
+    return window.ARENA.auth.signIn().then(function (u) {
+      roomState.myUid = u.uid;
+      roomState.name = u.name;
+      return u;
+    });
+  }
+
+  function renderHome(panel) {
     var html = '<h3>' + t('room.title') + '</h3>'
       + '<div class="arena-row">'
       + '<button class="arena-btn" data-room="create">' + t('room.create') + '</button>'
@@ -141,14 +41,6 @@ elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
     panel.querySelector('[data-room="join"]').addEventListener('click', function () {
       var code = panel.querySelector('#room-code-input').value.trim().toUpperCase();
       if (code) joinRoomFlow(panel, code);
-    });
-  }
-
-  function ensureName() {
-    return window.ARENA.fb.ensureUser().then(function (u) {
-      roomState.myUid = u.uid;
-      roomState.name = window.ARENA.fb.displayName(u);
-      return u;
     });
   }
 
@@ -202,6 +94,8 @@ elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
     panel.querySelector('#room-body').innerHTML = html;
     var wa = document.getElementById('room-share-wa');
     if (wa) wa.addEventListener('click', function () {
+      var cfg = window.ARENA.config;
+      var locale = (root && root.getAttribute('data-locale')) || cfg.defaultLang;
       var url = 'https://' + cfg.domain + (cfg.blogs[locale].path === '/' ? '/' : cfg.blogs[locale].path) + '?room=' + roomState.code;
       window.open('https://wa.me/?text=' + encodeURIComponent(t('room.inviteText', { code: roomState.code, url: url })), '_blank');
     });
@@ -220,7 +114,6 @@ elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
 
     if (room.status === 'results') { renderRoomResults(panel, room); return; }
 
-    /* Count how many questions each player has answered to know if we're done. */
     var allDone = true;
     Object.keys(room.players || {}).forEach(function (uid) {
       if (window.ARENA.rooms.answersCount(room, uid) < pack.length) allDone = false;
@@ -255,16 +148,13 @@ elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
       return;
     }
 
-    /* I've answered everything — wait, or reveal if host and all players are done. */
     html += '<p class="arena-muted" style="text-align:center">' + t('room.waitingPlayers') + '</p>';
     if (room.players && room.players[roomState.myUid] && room.host === roomState.myUid && allDone) {
       html += '<div style="text-align:center;margin-block-start:12px"><button class="arena-btn" id="room-reveal">' + t('room.reveal') + '</button></div>';
     }
     panel.querySelector('#room-body').innerHTML = html;
     var reveal = document.getElementById('room-reveal');
-    if (reveal) reveal.addEventListener('click', function () {
-      window.ARENA.rooms.finishRoom(roomState.code);
-    });
+    if (reveal) reveal.addEventListener('click', function () { window.ARENA.rooms.finishRoom(roomState.code); });
   }
 
   function renderRoomResults(panel, room) {
@@ -290,50 +180,24 @@ elView.innerHTML = '<div class="arena-status">' + t('loading') + '…</div>';
     });
   }
 
-  function wireSidebarActions() {
-    document.querySelectorAll('[data-arena-action]').forEach(function (btn) {
+  UI.wireSidebarActions = function () {
+    if (!root) return;
+    root.querySelectorAll('[data-arena-action]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var panel = document.getElementById('room-panel') || roomPanel();
         panel.scrollIntoView({ behavior: 'smooth' });
         var action = btn.getAttribute('data-arena-action');
         if (action === 'create-room') { createRoomFlow(panel); }
-        if (action === 'join-room') { renderRoomHome(panel); }
+        if (action === 'join-room') { renderHome(panel); }
       });
     });
-  }
+  };
 
-  /* ---- Premium: hide ads when flag active ---- */
-  function hideAdsForPremium() {
-    if (!window.ARENA.fb.hasConfig()) return;
-    window.ARENA.fb.ensureUser().then(function (u) {
-      return window.ARENA.fb.isPremium(u.uid);
-    }).then(function (premium) {
-      if (premium) {
-        document.querySelectorAll('.ad-slot').forEach(function (slot) { slot.style.display = 'none'; });
-        if (window.googletag && window.googletag.pubads) {
-          try { window.googletag.pubads().clear(); } catch (e) {}
-        }
-      }
-    }).catch(function () {});
-  }
-
-/* ---- Boot ---- */
-window.ARENA.nav = { show: show, setActive: setActive };
-window.ARENA.hub.attach(elView);
-renderNav();
-show(active);
-wireSidebarActions();
-hideAdsForPremium();
-
-  window.addEventListener('hashchange', function () {
-    var v = window.location.hash.replace('#', '');
-    if (tabs.some(function (x) { return x.id === v; }) && v !== active) show(v);
-  });
-
-  var roomFromUrl = new URLSearchParams(window.location.search).get('room');
-  if (roomFromUrl) {
+  UI.openFromUrl = function (code) {
     var panel = roomPanel();
-    joinRoomFlow(panel, roomFromUrl.toUpperCase());
-  }
-})();
+    if (panel) joinRoomFlow(panel, code.toUpperCase());
+  };
 
+  UI.createRoomFlow = createRoomFlow;
+  UI.renderHome = renderHome;
+})();
